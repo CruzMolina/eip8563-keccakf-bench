@@ -1,0 +1,6 @@
+name = "eip8563_keccakf_bench"
+version = "0.1.0"
+defaultTargets = ["Eip8563Bench"]
+
+[[lean_lib]]
+name = "Eip8563Bench"
